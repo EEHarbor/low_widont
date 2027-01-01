@@ -38,7 +38,6 @@ class Low_widont extends Pi
      * Constructor
      *
      * @param      string
-     * @return     string
      */
     public function __construct($str = '')
     {
@@ -54,12 +53,6 @@ class Low_widont extends Pi
         // -------------------------------------------
 
         $this->return_data = preg_replace('/\s+(\S+)$/', '&#160;$1', rtrim($this->return_data));
-
-        // -------------------------------------------
-        // Return for good measure
-        // -------------------------------------------
-
-        return $this->return_data;
     }
 
     // --------------------------------------------------------------------
